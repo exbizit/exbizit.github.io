@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-16T19:24:28.547Z",
+  "updated": "2026-11-23T20:58:56.438Z",
   "bands": {
     "hoster": [
       {
@@ -219,6 +219,17 @@
       }
     ],
     "rogersonlyson": [
+      {
+        "id": "5vAYDTZAW3ySKhEuQZFRr2",
+        "title": "...for Sore Eyes",
+        "type": "single",
+        "date": "2026-11-17",
+        "cover": "https://i.scdn.co/image/ab67616d00001e028e30af7739f829da0f590bae",
+        "spotify": "https://open.spotify.com/album/5vAYDTZAW3ySKhEuQZFRr2",
+        "appleMusic": "https://music.apple.com/us/album/for-sore-eyes-single/6829603443",
+        "bandcamp": null,
+        "previewUrl": null
+      },
       {
         "id": "07BQ5A74Fx586R7DwtHUzA",
         "title": "lost project b/w emitting light",
