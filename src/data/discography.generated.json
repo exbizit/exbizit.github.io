@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T22:08:49.360Z",
+  "updated": "2026-12-07T22:38:04.484Z",
   "bands": {
     "hoster": [
       {
@@ -193,7 +193,7 @@
         "spotify": "https://open.spotify.com/album/3refLta7tVoEwhMJCnYrFK",
         "appleMusic": "https://music.apple.com/us/album/grindset-single/1880643712",
         "bandcamp": null,
-        "previewUrl": null
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/52/ff/7a/52ff7aaf-0f29-be94-ebca-9fd847616125/mzaf_17972850970908421708.plus.aac.p.m4a"
       },
       {
         "id": "1tC1NN3RAc5BsjlSszjj8g",
@@ -215,7 +215,7 @@
         "spotify": "https://open.spotify.com/album/6WvL7SbOR4YQ7hMCw0Uq5Z",
         "appleMusic": "https://music.apple.com/us/album/all-the-sights-around-you/1719017573",
         "bandcamp": null,
-        "previewUrl": null
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/82/e0/65/82e065ab-44f0-ea6e-740b-4041873da663/mzaf_12584694900594229512.plus.aac.p.m4a"
       }
     ],
     "rogersonlyson": [
@@ -228,7 +228,7 @@
         "spotify": "https://open.spotify.com/album/5vAYDTZAW3ySKhEuQZFRr2",
         "appleMusic": "https://music.apple.com/us/album/for-sore-eyes-single/6829603443",
         "bandcamp": null,
-        "previewUrl": null
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ba/35/ec/ba35ec74-2c98-f063-2625-1f768df92691/mzaf_2374781327238305526.plus.aac.p.m4a"
       },
       {
         "id": "07BQ5A74Fx586R7DwtHUzA",
@@ -239,7 +239,7 @@
         "spotify": "https://open.spotify.com/album/07BQ5A74Fx586R7DwtHUzA",
         "appleMusic": "https://music.apple.com/us/album/lost-project-b-w-emitting-light-single/1758647539",
         "bandcamp": "https://rogersonlyson.bandcamp.com/album/lost-project-b-w-emitting-light",
-        "previewUrl": null
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/42/8e/73/428e739a-8be3-f992-6628-728dfe141b39/mzaf_9161460130828657244.plus.aac.p.m4a"
       },
       {
         "id": "0VX3bCGOXm8eDkUrqX6hpk",
@@ -250,7 +250,7 @@
         "spotify": "https://open.spotify.com/album/0VX3bCGOXm8eDkUrqX6hpk",
         "appleMusic": "https://music.apple.com/us/album/marie/1722642380",
         "bandcamp": "https://rogersonlyson.bandcamp.com/album/marie",
-        "previewUrl": null
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/df/c6/c9/dfc6c907-cd7a-93f2-2adf-cd0882c6abc0/mzaf_18314464987974343121.plus.aac.p.m4a"
       }
     ]
   }
