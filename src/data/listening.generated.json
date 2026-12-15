@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T22:37:41.770Z",
+  "updated": "2026-12-15T06:18:06.421Z",
   "profileUrl": null,
   "artists": [
     {
@@ -10,10 +10,10 @@
       "tracks": [
         "HeliMAn",
         "Goin Back 2 Ella",
-        "EARNËD IT",
         "On tha linë",
-        "Forëally / 4Ly",
-        "Countup"
+        "EARNËD IT",
+        "Countup",
+        "Lil Krazy"
       ]
     },
     {
@@ -45,6 +45,20 @@
       ]
     },
     {
+      "name": "Playboi Carti",
+      "imageUrl": "https://i.scdn.co/image/ab67616100005174ba50ca67ffc3097f6ea1710a",
+      "genres": [],
+      "url": "https://open.spotify.com/artist/699OTQXzgjhIYAHMy9RyPD",
+      "tracks": [
+        "Not PLaying",
+        "Location",
+        "AHH YEA",
+        "OPM BABI",
+        "POP OUT",
+        "Vamp Anthem"
+      ]
+    },
+    {
       "name": "charlie",
       "imageUrl": "https://i.scdn.co/image/ab676161000051745433e36f3bf2a3052ebf9b54",
       "genres": [],
@@ -72,17 +86,15 @@
       ]
     },
     {
-      "name": "Playboi Carti",
-      "imageUrl": "https://i.scdn.co/image/ab67616100005174ba50ca67ffc3097f6ea1710a",
+      "name": "sallywants",
+      "imageUrl": "https://i.scdn.co/image/ab6761610000517453e384d224c622d499b77f3e",
       "genres": [],
-      "url": "https://open.spotify.com/artist/699OTQXzgjhIYAHMy9RyPD",
+      "url": "https://open.spotify.com/artist/3sxUJTma27IDz1vRS8n8iZ",
       "tracks": [
-        "Location",
-        "AHH YEA",
-        "Not PLaying",
-        "Vamp Anthem",
-        "Long Time - Intro",
-        "New Tank"
+        "fun",
+        "song for kim",
+        "spin",
+        "illseeuthen"
       ]
     },
     {
@@ -151,32 +163,6 @@
       ]
     },
     {
-      "name": "They Are Gutting a Body of Water",
-      "imageUrl": "https://i.scdn.co/image/ab6761610000517492258ad2dfc70241d72496e3",
-      "genres": [],
-      "url": "https://open.spotify.com/artist/2VhTBaV2Io9AJe661MUTEj",
-      "tracks": [
-        "5dime (ft. DJ Manny)",
-        "the chase",
-        "yellow dolphins (ft. Cooking, RXKNephew, FearDorian, Izzy Camina)",
-        "heart knower (ft. Full Body 2)",
-        "rodman (ft. Hotline TNT)",
-        "kool marder (ft. Cashier)"
-      ]
-    },
-    {
-      "name": "sallywants",
-      "imageUrl": "https://i.scdn.co/image/ab6761610000517453e384d224c622d499b77f3e",
-      "genres": [],
-      "url": "https://open.spotify.com/artist/3sxUJTma27IDz1vRS8n8iZ",
-      "tracks": [
-        "fun",
-        "song for kim",
-        "spin",
-        "illseeuthen"
-      ]
-    },
-    {
       "name": "Mac Miller",
       "imageUrl": "https://i.scdn.co/image/ab67616100005174ed3b89aa602145fde71a163a",
       "genres": [],
@@ -232,13 +218,60 @@
       ]
     },
     {
+      "name": "Che",
+      "imageUrl": "https://i.scdn.co/image/ab67616100005174856122aa629701a14755ab65",
+      "genres": [],
+      "url": "https://open.spotify.com/artist/5A7T1LAGJg5NXySBoIKUmF",
+      "tracks": [
+        "MAKE OUT WITH MY CHOPPA",
+        "MONSTER",
+        "DIRTY SPRITE",
+        "HOLY MOLY",
+        "CUTTHROAT"
+      ]
+    },
+    {
       "name": "buoa",
       "imageUrl": "https://i.scdn.co/image/ab67616100005174dc9936551d5f9347058920f9",
       "genres": [],
       "url": "https://open.spotify.com/artist/1eJFo7AAyT6bFuWaL9M4M2",
       "tracks": [
-        "Heartlock",
-        "Never Changed"
+        "Never Changed",
+        "HeliMAn",
+        "Heartlock"
+      ]
+    },
+    {
+      "name": "They Are Gutting a Body of Water",
+      "imageUrl": "https://i.scdn.co/image/ab6761610000517492258ad2dfc70241d72496e3",
+      "genres": [],
+      "url": "https://open.spotify.com/artist/2VhTBaV2Io9AJe661MUTEj",
+      "tracks": [
+        "the chase",
+        "5dime (ft. DJ Manny)",
+        "kool marder (ft. Cashier)",
+        "texas instruments - Audiotree Live Version",
+        "sour diesel",
+        "trainers"
+      ]
+    },
+    {
+      "name": "Swapa",
+      "imageUrl": "https://i.scdn.co/image/ab67616100005174925db20cefad00a45ad16266",
+      "genres": [],
+      "url": "https://open.spotify.com/artist/37v7VwiEJ4ImKCmCrA2Z6a",
+      "tracks": [
+        "get dat"
+      ]
+    },
+    {
+      "name": "Ken Carson",
+      "imageUrl": "https://i.scdn.co/image/ab6761610000517435033cc5f61a8529cb15f1de",
+      "genres": [],
+      "url": "https://open.spotify.com/artist/3gBZUcNeVumkeeJ19CY2sX",
+      "tracks": [
+        "LiveLeak",
+        "Off The Meter (with Playboi Carti & Destroy Lonely)"
       ]
     },
     {
@@ -264,17 +297,6 @@
         "Reversal",
         "Dissonance",
         "Calendar"
-      ]
-    },
-    {
-      "name": "Che",
-      "imageUrl": "https://i.scdn.co/image/ab67616100005174856122aa629701a14755ab65",
-      "genres": [],
-      "url": "https://open.spotify.com/artist/5A7T1LAGJg5NXySBoIKUmF",
-      "tracks": [
-        "MAKE OUT WITH MY CHOPPA",
-        "MONSTER",
-        "HOLY MOLY"
       ]
     },
     {
@@ -337,7 +359,6 @@
       "genres": [],
       "url": "https://open.spotify.com/artist/4j7DrazfBZLLD0OrVoAtEe",
       "tracks": [
-        "We Might as Well Be Strangers (ft. Wednesday)",
         "Twin Plagues",
         "June 2 - Early Version"
       ]
@@ -364,7 +385,8 @@
         "Huckleberry",
         "Negotiating the Charade",
         "Broken Records",
-        "Hipsterectomy"
+        "Hipsterectomy",
+        "Changing Lanes"
       ]
     },
     {
@@ -386,17 +408,6 @@
         "lyre",
         "skinny/baby",
         "vitamin beauty"
-      ]
-    },
-    {
-      "name": "Charli xcx",
-      "imageUrl": "https://i.scdn.co/image/ab676161000051746fa76436a2bba83b9f1d6fd1",
-      "genres": [],
-      "url": "https://open.spotify.com/artist/25uiPmTg16RbhZWAqwLBy5",
-      "tracks": [
-        "Yeah",
-        "SS26",
-        "Rock Music"
       ]
     },
     {
@@ -432,15 +443,6 @@
       ]
     },
     {
-      "name": "Ken Carson",
-      "imageUrl": "https://i.scdn.co/image/ab6761610000517435033cc5f61a8529cb15f1de",
-      "genres": [],
-      "url": "https://open.spotify.com/artist/3gBZUcNeVumkeeJ19CY2sX",
-      "tracks": [
-        "LiveLeak"
-      ]
-    },
-    {
       "name": "Trapped Under Ice",
       "imageUrl": "https://i.scdn.co/image/b7daae07e91d057ed5dba673314a071cde5852bd",
       "genres": [],
@@ -463,6 +465,15 @@
       "url": "https://open.spotify.com/artist/4q2SrEkJOVGe1Yuug8HPRl",
       "tracks": [
         "Glue"
+      ]
+    },
+    {
+      "name": "Charli xcx",
+      "imageUrl": "https://i.scdn.co/image/ab676161000051746fa76436a2bba83b9f1d6fd1",
+      "genres": [],
+      "url": "https://open.spotify.com/artist/25uiPmTg16RbhZWAqwLBy5",
+      "tracks": [
+        "Yeah"
       ]
     },
     {
@@ -511,7 +522,8 @@
       "url": "https://open.spotify.com/artist/3F5d8k90zTpcnmzYnqXMRw",
       "tracks": [
         "Under The Gun",
-        "illusion hue (ft. Toner)"
+        "illusion hue (ft. Toner)",
+        "Cleo"
       ]
     },
     {
@@ -530,15 +542,6 @@
       "url": "https://open.spotify.com/artist/6Rs7Ufqb4h0FTuVg6wlqOy",
       "tracks": [
         "F&N"
-      ]
-    },
-    {
-      "name": "Wyatt Smith",
-      "imageUrl": "https://i.scdn.co/image/ab67616100005174ffe7d469e89ff79193264d6b",
-      "genres": [],
-      "url": "https://open.spotify.com/artist/2ojPjUHMgAjREvG9cBCA09",
-      "tracks": [
-        "this way"
       ]
     },
     {
@@ -574,6 +577,18 @@
       ]
     },
     {
+      "artist": "sallywants",
+      "album": "song for kim / fun",
+      "track": "fun",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e024bed2518aff9297a89badd67",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9e/d2/aa/9ed2aa7f-de85-3e9a-0384-875844b0a753/mzaf_2094400068078450946.plus.aac.p.m4a",
+      "url": "https://open.spotify.com/track/0JxH3tUxL4PukJtDGsSPba",
+      "tracks": [
+        "fun",
+        "song for kim"
+      ]
+    },
+    {
       "artist": "Yeat",
       "album": "4L",
       "track": "Goin Back 2 Ella",
@@ -583,20 +598,20 @@
       "tracks": [
         "Goin Back 2 Ella",
         "Forëally / 4Ly",
-        "Big Stonëz",
-        "Tëslas & Rovers",
         "Sorry Bout That",
-        "Ok Kool",
-        "Bëd Side",
+        "Tëslas & Rovers",
         "Off Tha Lot",
-        "Swërved It",
-        "Talk 2 God",
+        "Ok Kool",
         "Livë Hi",
+        "Talk 2 God",
+        "Bëd Side",
         "All I See",
         "Mountain Climbërs",
         "Jus Wokëup",
         "Chanëlly",
+        "Swërved It",
         "Money Twërk",
+        "Big Stonëz",
         "WTF",
         "Provë sum (feat. SeptembersRich)",
         "Trië 2 Tell U outro",
@@ -625,29 +640,6 @@
       ]
     },
     {
-      "artist": "sallywants",
-      "album": "song for kim / fun",
-      "track": "fun",
-      "coverUrl": "https://i.scdn.co/image/ab67616d00001e024bed2518aff9297a89badd67",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9e/d2/aa/9ed2aa7f-de85-3e9a-0384-875844b0a753/mzaf_2094400068078450946.plus.aac.p.m4a",
-      "url": "https://open.spotify.com/track/0JxH3tUxL4PukJtDGsSPba",
-      "tracks": [
-        "fun",
-        "song for kim"
-      ]
-    },
-    {
-      "artist": "Nine Vicious",
-      "album": "Studio Addict",
-      "track": "F&N",
-      "coverUrl": "https://i.scdn.co/image/ab67616d00001e021cec51f9e221e8bfcf5c987e",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/99/0e/6e/990e6ec2-5eea-8981-ecfa-c13a8f2f1724/mzaf_1550240104675421352.plus.aac.p.m4a",
-      "url": "https://open.spotify.com/track/5CYG12r6ZdRx5LbIx64oKV",
-      "tracks": [
-        "F&N"
-      ]
-    },
-    {
       "artist": "helvetica",
       "album": "Inheritance",
       "track": "Learned Degradation",
@@ -664,20 +656,14 @@
       ]
     },
     {
-      "artist": "Yeat",
-      "album": "COCOON",
-      "track": "EARNËD IT",
-      "coverUrl": "https://i.scdn.co/image/ab67616d00001e027013f42ca4a4d0965d5ad6c1",
-      "previewUrl": null,
-      "url": "https://open.spotify.com/track/0F0uSTQGmuF1JxmEtbZFxw",
+      "artist": "Nine Vicious",
+      "album": "Studio Addict",
+      "track": "F&N",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e021cec51f9e221e8bfcf5c987e",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/99/0e/6e/990e6ec2-5eea-8981-ecfa-c13a8f2f1724/mzaf_1550240104675421352.plus.aac.p.m4a",
+      "url": "https://open.spotify.com/track/5CYG12r6ZdRx5LbIx64oKV",
       "tracks": [
-        "EARNËD IT",
-        "IN2THAT",
-        "MISS MY DAWG (feat. Drake)",
-        "HOLY WATËR",
-        "COCOON",
-        "LUH BIRK",
-        "TËNNIS"
+        "F&N"
       ]
     },
     {
@@ -692,6 +678,21 @@
       ]
     },
     {
+      "artist": "Che",
+      "album": "REST IN BASS: ENCORE",
+      "track": "MAKE OUT WITH MY CHOPPA",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02f7f1e129b06640d7836c9a5c",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ff/ba/1e/ffba1e7b-bd25-6949-2e04-cbe3c8356308/mzaf_17598713835139442584.plus.aac.p.m4a",
+      "url": "https://open.spotify.com/track/1gK8piCdSoSZoLxB0K5mOe",
+      "tracks": [
+        "MAKE OUT WITH MY CHOPPA",
+        "MONSTER",
+        "DIRTY SPRITE",
+        "HOLY MOLY",
+        "CUTTHROAT"
+      ]
+    },
+    {
       "artist": "Yeat",
       "album": "2 Alivë",
       "track": "On tha linë",
@@ -700,17 +701,16 @@
       "url": "https://open.spotify.com/track/37nYSBS0MfRCm913QwCCYo",
       "tracks": [
         "On tha linë",
+        "Nvr again",
         "Poppin",
         "Luh gëek",
-        "Doublë",
-        "Nvr again",
-        "Outsidë (feat. Young Thug)",
         "Jus bëtter",
-        "Rackz got më (feat. Gunna)",
-        "Jump",
-        "Rëal six",
+        "Dnt lië",
+        "Doublë",
         "Taliban",
-        "Dnt lië"
+        "Outsidë (feat. Young Thug)",
+        "Jump",
+        "Rëal six"
       ]
     },
     {
@@ -739,6 +739,23 @@
         "put on your big girl panties and deal with it!",
         "my tombstone will be my degree",
         "bloodstane on the hi-way"
+      ]
+    },
+    {
+      "artist": "Yeat",
+      "album": "COCOON",
+      "track": "EARNËD IT",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e027013f42ca4a4d0965d5ad6c1",
+      "previewUrl": null,
+      "url": "https://open.spotify.com/track/0F0uSTQGmuF1JxmEtbZFxw",
+      "tracks": [
+        "EARNËD IT",
+        "MISS MY DAWG (feat. Drake)",
+        "IN2THAT",
+        "HOLY WATËR",
+        "COCOON",
+        "LUH BIRK",
+        "TËNNIS"
       ]
     },
     {
@@ -783,16 +800,18 @@
       ]
     },
     {
-      "artist": "Che",
-      "album": "REST IN BASS: ENCORE",
-      "track": "MAKE OUT WITH MY CHOPPA",
-      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02f7f1e129b06640d7836c9a5c",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ff/ba/1e/ffba1e7b-bd25-6949-2e04-cbe3c8356308/mzaf_17598713835139442584.plus.aac.p.m4a",
-      "url": "https://open.spotify.com/track/1gK8piCdSoSZoLxB0K5mOe",
+      "artist": "Playboi Carti",
+      "album": "Whole Lotta Red",
+      "track": "Not PLaying",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0298ea0e689c91f8fea726d9bb",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ce/61/9a/ce619acc-40f8-5bf0-c6d8-5649dacc5d3c/mzaf_9048266760750013994.plus.aac.p.m4a",
+      "url": "https://open.spotify.com/track/03rcC8SVxCa9UdY5qgkITe",
       "tracks": [
-        "MAKE OUT WITH MY CHOPPA",
-        "MONSTER",
-        "HOLY MOLY"
+        "Not PLaying",
+        "Vamp Anthem",
+        "New Tank",
+        "Rockstar Made",
+        "Beno!"
       ]
     },
     {
@@ -829,6 +848,17 @@
       ]
     },
     {
+      "artist": "sallywants",
+      "album": "spin",
+      "track": "spin",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02c0753eb8eec38c8ce6137e03",
+      "previewUrl": null,
+      "url": "https://open.spotify.com/track/0VV5qw8aRLPwudmgDfjRok",
+      "tracks": [
+        "spin"
+      ]
+    },
+    {
       "artist": "Helvetia",
       "album": "The Original Gladness Tape",
       "track": "Hybrid Moments",
@@ -853,6 +883,17 @@
       ]
     },
     {
+      "artist": "Ecco2k, Thaiboy Digital, Bladee",
+      "album": "Trash Island",
+      "track": "Western Union",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0289fc8b71ce74de508e3109af",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f2/bf/57/f2bf57c8-a305-e177-3d5d-5a19a358a4a5/mzaf_7971060205105349918.plus.aac.p.m4a",
+      "url": "https://open.spotify.com/track/1zX178V8sWozr96MrfmRun",
+      "tracks": [
+        "Western Union"
+      ]
+    },
+    {
       "artist": "partner",
       "album": "Digging",
       "track": "Digging",
@@ -861,6 +902,17 @@
       "url": "https://open.spotify.com/track/2HVDnly7Yzlvdh8c34oaFK",
       "tracks": [
         "Digging"
+      ]
+    },
+    {
+      "artist": "Drake, Yeat",
+      "album": "For All The Dogs",
+      "track": "IDGAF (feat. Yeat)",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e027d384516b23347e92a587ed1",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fd/4c/70/fd4c7029-d13d-9f28-9d54-028765a2594d/mzaf_7174145725832971541.plus.aac.p.m4a",
+      "url": "https://open.spotify.com/track/2YSzYUF3jWqb9YP9VXmpjE",
+      "tracks": [
+        "IDGAF (feat. Yeat)"
       ]
     },
     {
@@ -933,6 +985,21 @@
       ]
     },
     {
+      "artist": "Yeat",
+      "album": "Up 2 Më",
+      "track": "Lying 4 fun",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02fb6da6fd52ffda0dba216b66",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d5/a9/2c/d5a92cd3-4b79-dee6-3f5c-65a68545365a/mzaf_7283233421859175903.plus.aac.p.m4a",
+      "url": "https://open.spotify.com/track/4VhHzTRapoR0Y1e9QKEijz",
+      "tracks": [
+        "Lying 4 fun",
+        "Gët Busy",
+        "Turban",
+        "Swërved It",
+        "Trëndy way (feat. SeptembersRich)"
+      ]
+    },
+    {
       "artist": "Robots Make Mistakes",
       "album": "Evolutionary War",
       "track": "1100",
@@ -957,6 +1024,17 @@
       ]
     },
     {
+      "artist": "OsamaSon",
+      "album": "Osama Season",
+      "track": "Troops",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02e1f991574784daee71f12551",
+      "previewUrl": null,
+      "url": "https://open.spotify.com/track/5ZOdgNcUja1P0wJHwIUafW",
+      "tracks": [
+        "Troops"
+      ]
+    },
+    {
       "artist": "Aphex Twin",
       "album": "Drukqs",
       "track": "Ziggomatic 17",
@@ -974,7 +1052,7 @@
       "album": "Grand Theft Auto VI: The Album",
       "track": "AHH YEA",
       "coverUrl": "https://i.scdn.co/image/ab67616d00001e026c5ca989e992f812b88c964d",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/95/59/f9/9559f979-ed9a-02aa-d30c-eb953d473c17/mzaf_16087004087878821634.plus.aac.p.m4a",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ce/61/9a/ce619acc-40f8-5bf0-c6d8-5649dacc5d3c/mzaf_9048266760750013994.plus.aac.p.m4a",
       "url": "https://open.spotify.com/track/5tLZfwzwK8KxoBsNwbNFDI",
       "tracks": [
         "AHH YEA"
@@ -1029,11 +1107,22 @@
       ]
     },
     {
+      "artist": "Bladee, Ecco2k",
+      "album": "Crest",
+      "track": "The Flag is Raised",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e028504a0836dfaa61b28930505",
+      "previewUrl": null,
+      "url": "https://open.spotify.com/track/7mebNFbb0ehL1IX1DMktdC",
+      "tracks": [
+        "The Flag is Raised"
+      ]
+    },
+    {
       "artist": "Earl Sweatshirt",
       "album": "SICK!",
       "track": "2010",
       "coverUrl": "https://i.scdn.co/image/ab67616d00001e02f81fb04069fd4b058284b903",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/da/d2/4a/dad24a3a-edcc-9cdc-7149-3470f7cb5027/mzaf_2541218273795171413.plus.aac.p.m4a",
+      "previewUrl": null,
       "url": "https://open.spotify.com/track/7ze7yEV1xvxPxuPaF0oUUU",
       "tracks": [
         "2010"
@@ -1044,7 +1133,7 @@
       "album": "So It Goes…",
       "track": "Pleased To Meet You",
       "coverUrl": "https://i.scdn.co/image/ab67616d00001e0228e17d68bcace25140f7457c",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4a/3e/98/4a3e984e-05e2-a5f6-9e6d-92612971ef2a/mzaf_17229351503816552744.plus.aac.p.m4a",
+      "previewUrl": null,
       "url": "https://open.spotify.com/track/2YPXgC4noAFFpX87iDerBe",
       "tracks": [
         "Pleased To Meet You",
@@ -1069,7 +1158,7 @@
       "album": "Phonetics On and On",
       "track": "2468",
       "coverUrl": "https://i.scdn.co/image/ab67616d00001e025879fd55abc5b89852ce08c8",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/69/77/82/697782ec-ce1e-7520-a781-690735954525/mzaf_1160523175426405360.plus.aac.p.m4a",
+      "previewUrl": null,
       "url": "https://open.spotify.com/track/4eTTNTTWTR2KpbwDHumCbn",
       "tracks": [
         "2468"
@@ -1089,17 +1178,40 @@
     },
     {
       "artist": "Playboi Carti",
-      "album": "Whole Lotta Red",
-      "track": "Not PLaying",
-      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0298ea0e689c91f8fea726d9bb",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ce/61/9a/ce619acc-40f8-5bf0-c6d8-5649dacc5d3c/mzaf_9048266760750013994.plus.aac.p.m4a",
-      "url": "https://open.spotify.com/track/03rcC8SVxCa9UdY5qgkITe",
+      "album": "MUSIC",
+      "track": "OPM BABI",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e026b219c8d8462bfe254a20469",
+      "previewUrl": null,
+      "url": "https://open.spotify.com/track/76yJsfb1CUy5Um8nFL7jKQ",
       "tracks": [
-        "Not PLaying",
-        "Vamp Anthem",
-        "New Tank",
-        "Rockstar Made",
-        "Beno!"
+        "OPM BABI",
+        "POP OUT",
+        "CRANK",
+        "OLYMPIAN",
+        "I SEEEEEE YOU BABY BOI",
+        "K POP",
+        "TOXIC (with Skepta)",
+        "EVIL J0RDAN",
+        "LIKE WEEZY",
+        "TRIM (with Future)",
+        "FINE SHIT",
+        "MUNYUN",
+        "RADAR",
+        "MOJO JOJO",
+        "DIS 1 GOT IT",
+        "WAKE UP F1LTHY (with Travis Scott)",
+        "OVERLY",
+        "GOOD CREDIT (with Kendrick Lamar)",
+        "RATHER LIE (with The Weeknd)",
+        "BACKD00R (feat. Kendrick Lamar & Jhené Aiko)",
+        "SOUTH ATLANTA BABY",
+        "TWIN TRIM (with Lil Uzi Vert)",
+        "COCAINE NOSE",
+        "HBA",
+        "WALK",
+        "JUMPIN (with Lil Uzi Vert)",
+        "CRUSH (with Travis Scott)",
+        "CHARGE DEM HOES A FEE (with Future & Travis Scott)"
       ]
     },
     {
@@ -1114,32 +1226,6 @@
         "Somewhere",
         "High speed calm air tonight",
         "Whoosh"
-      ]
-    },
-    {
-      "artist": "Yeat",
-      "album": "Up 2 Më",
-      "track": "Gët Busy",
-      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02fb6da6fd52ffda0dba216b66",
-      "previewUrl": null,
-      "url": "https://open.spotify.com/track/0SHO7NVnp3U5NFc9YWkPCR",
-      "tracks": [
-        "Gët Busy",
-        "Lying 4 fun",
-        "Turban",
-        "Swërved It",
-        "Trëndy way (feat. SeptembersRich)"
-      ]
-    },
-    {
-      "artist": "sallywants",
-      "album": "spin",
-      "track": "spin",
-      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02c0753eb8eec38c8ce6137e03",
-      "previewUrl": null,
-      "url": "https://open.spotify.com/track/0VV5qw8aRLPwudmgDfjRok",
-      "tracks": [
-        "spin"
       ]
     },
     {
@@ -1158,7 +1244,7 @@
       "album": "serotonin",
       "track": "sex",
       "coverUrl": "https://i.scdn.co/image/ab67616d00001e021033bce42435aca72a15216c",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c1/d6/9c/c1d69c6a-affa-00fa-7b6f-428aef0ec11a/mzaf_15020464036244984714.plus.aac.p.m4a",
+      "previewUrl": null,
       "url": "https://open.spotify.com/track/0umbyJEk1bFcE2Prlzb3z7",
       "tracks": [
         "sex",
@@ -1184,18 +1270,19 @@
       "previewUrl": null,
       "url": "https://open.spotify.com/track/1Kbz3AER5Ga4O4U4C94EPM",
       "tracks": [
-        "Clara’s Mouth"
+        "Clara’s Mouth",
+        "Soft Soap"
       ]
     },
     {
-      "artist": "Ecco2k, Thaiboy Digital, Bladee",
-      "album": "Trash Island",
-      "track": "Western Union",
-      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0289fc8b71ce74de508e3109af",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f2/bf/57/f2bf57c8-a305-e177-3d5d-5a19a358a4a5/mzaf_7971060205105349918.plus.aac.p.m4a",
-      "url": "https://open.spotify.com/track/1zX178V8sWozr96MrfmRun",
+      "artist": "Yeat, Don Toliver",
+      "album": "ADL",
+      "track": "Griddlë",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0245e018eb7fc9ebc610ae4a64",
+      "previewUrl": null,
+      "url": "https://open.spotify.com/track/1VvXLOfkv1zxa3LZ0zBXt2",
       "tracks": [
-        "Western Union"
+        "Griddlë"
       ]
     },
     {
@@ -1203,36 +1290,10 @@
       "album": "Lava Land",
       "track": "Anthropology Anthology",
       "coverUrl": "https://i.scdn.co/image/ab67616d00001e022b937dc73eb2e98cc563c964",
-      "previewUrl": null,
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/53/d6/12/53d612f4-6d1b-2710-2e33-117c19392d53/mzaf_9972600442528294493.plus.aac.p.m4a",
       "url": "https://open.spotify.com/track/29Fkq1A2MNYHZ7djK2bSpA",
       "tracks": [
         "Anthropology Anthology"
-      ]
-    },
-    {
-      "artist": "They Are Gutting a Body of Water, DJ Manny",
-      "album": "KOOL FAITH / LOOSIES II",
-      "track": "5dime (ft. DJ Manny)",
-      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02af0bd44f39eec2408b132bb1",
-      "previewUrl": null,
-      "url": "https://open.spotify.com/track/2AXuAGSTbhwR5Ttglk20tN",
-      "tracks": [
-        "5dime (ft. DJ Manny)",
-        "yellow dolphins (ft. Cooking, RXKNephew, FearDorian, Izzy Camina)",
-        "heart knower (ft. Full Body 2)",
-        "rodman (ft. Hotline TNT)",
-        "kool marder (ft. Cashier)",
-        "the rook",
-        "stone driveway bypass (ft. dupontpavilion, beat fella)",
-        "let it kill you",
-        "charter spec (ft. Horse Jumper of Love)",
-        "my Happening (ft. SPIRIT OF THE BEEHIVE)",
-        "paint the bride",
-        "sport with Me",
-        "illusion hue (ft. Toner)",
-        "old irish (ft. Taurus Judge, Fib, Melaina Kol)",
-        "free willy",
-        "raincheat (ft. Morgan Garrett)"
       ]
     },
     {
@@ -1240,10 +1301,21 @@
       "album": "Manos de Piedra (Revisitada)",
       "track": "Manos de Piedra - Revisitada",
       "coverUrl": "https://i.scdn.co/image/ab67616d00001e02fdc67334383b8e299574e610",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/43/f6/d2/43f6d21d-db96-abc7-0c2a-585b2240cee0/mzaf_6793257767850792379.plus.aac.p.m4a",
+      "previewUrl": null,
       "url": "https://open.spotify.com/track/2HLEsV5PW4nP7L6yNdoLqF",
       "tracks": [
         "Manos de Piedra - Revisitada"
+      ]
+    },
+    {
+      "artist": "sallywants",
+      "album": "illseeuthen",
+      "track": "illseeuthen",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02511160a253f5f739c78d985b",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/27/68/c3/2768c3fb-30ad-0bad-0acc-dfab0974f3f2/mzaf_16505006497113845154.plus.aac.p.m4a",
+      "url": "https://open.spotify.com/track/2ZA04shbkBGLD3ASIpmSmW",
+      "tracks": [
+        "illseeuthen"
       ]
     },
     {
@@ -1288,6 +1360,17 @@
       ]
     },
     {
+      "artist": "Swapa",
+      "album": "get dat",
+      "track": "get dat",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0219207582568a1b8ca2d7a482",
+      "previewUrl": null,
+      "url": "https://open.spotify.com/track/3xqpwn7p0vOpnmQmoWdEda",
+      "tracks": [
+        "get dat"
+      ]
+    },
+    {
       "artist": "Playboi Carti",
       "album": "Die Lit",
       "track": "Long Time - Intro",
@@ -1325,7 +1408,7 @@
       "album": "Loveless",
       "track": "Sometimes",
       "coverUrl": "https://i.scdn.co/image/ab67616d00001e0245d60424109af911a1a2b1ef",
-      "previewUrl": null,
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/45/37/57/45375737-8e14-a79e-9d25-a910cd848ebb/mzaf_15445439003391261775.plus.aac.p.m4a",
       "url": "https://open.spotify.com/track/5KBKqxYY263Tr0haAu3fMz",
       "tracks": [
         "Sometimes"
@@ -1382,11 +1465,22 @@
       ]
     },
     {
+      "artist": "Yeat",
+      "album": "Lyfë",
+      "track": "Out thë way",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e028373f87eba4f2880e92fb962",
+      "previewUrl": null,
+      "url": "https://open.spotify.com/track/6IyoLWzljeR3ldQo4KWHT6",
+      "tracks": [
+        "Out thë way"
+      ]
+    },
+    {
       "artist": "Mako Road",
       "album": "The Sun Comes Up",
       "track": "The Sun Comes Up",
       "coverUrl": "https://i.scdn.co/image/ab67616d00001e02b1472111dcfb4c0eb5bf5bde",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/86/a4/86/86a486af-6e96-d0e9-6e3c-f26ffe0d4b6d/mzaf_14004379935795981535.plus.aac.p.m4a",
+      "previewUrl": null,
       "url": "https://open.spotify.com/track/6aNVEIjxBi4gm0t1CFg7uk",
       "tracks": [
         "The Sun Comes Up"
@@ -1397,7 +1491,7 @@
       "album": "RULES",
       "track": "Get Me My Blade",
       "coverUrl": "https://i.scdn.co/image/ab67616d00001e02cd76f9dade29f4f04eea7171",
-      "previewUrl": null,
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/43/f4/69/43f46921-a0e0-fbf1-f135-001ee181f6c4/mzaf_17595681517370204439.plus.aac.p.m4a",
       "url": "https://open.spotify.com/track/755pqTADSPtxrN4oR9q7p8",
       "tracks": [
         "Get Me My Blade"
@@ -1408,21 +1502,22 @@
       "album": "2020initialsequence2022",
       "track": "ador//ation",
       "coverUrl": "https://i.scdn.co/image/ab67616d00001e022f24d2a88c60536f21acc2bd",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/45/3f/f5/453ff58d-7f68-d98e-657a-df0c1eb8c46a/mzaf_8070433796485115525.plus.aac.p.m4a",
+      "previewUrl": null,
       "url": "https://open.spotify.com/track/78EAt9N98CUmaYVwZpdHCJ",
       "tracks": [
         "ador//ation"
       ]
     },
     {
-      "artist": "Bladee, Ecco2k",
-      "album": "Crest",
-      "track": "The Flag is Raised",
-      "coverUrl": "https://i.scdn.co/image/ab67616d00001e028504a0836dfaa61b28930505",
+      "artist": "Ken Carson",
+      "album": "More Chaos",
+      "track": "LiveLeak",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0253b16cd45ce027fc7b65f9e8",
       "previewUrl": null,
-      "url": "https://open.spotify.com/track/7mebNFbb0ehL1IX1DMktdC",
+      "url": "https://open.spotify.com/track/7aURTqVzpZxkJfboCvGc69",
       "tracks": [
-        "The Flag is Raised"
+        "LiveLeak",
+        "Off The Meter (with Playboi Carti & Destroy Lonely)"
       ]
     },
     {
@@ -1430,7 +1525,7 @@
       "album": "Bite It Off",
       "track": "Bite It Off",
       "coverUrl": "https://i.scdn.co/image/ab67616d00001e02a16b2718382b26bcbaf47f5a",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/da/41/e6/da41e69e-345d-d80c-caba-43392240a8e9/mzaf_5714480910628652737.plus.aac.p.m4a",
+      "previewUrl": null,
       "url": "https://open.spotify.com/track/7sfBvf1OKYrOEfNwW75P1g",
       "tracks": [
         "Bite It Off"
@@ -1441,10 +1536,22 @@
       "album": "White Buffalo Roam",
       "track": "Under The Gun",
       "coverUrl": "https://i.scdn.co/image/ab67616d00001e02ec8488c15885ff0d48b0e316",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/46/22/8b/46228b60-5862-504b-8a7d-be5f380dcd12/mzaf_7373476505601374685.plus.aac.p.m4a",
+      "previewUrl": null,
       "url": "https://open.spotify.com/track/01cp9DwLVyNvk0g7ZKeFVy",
       "tracks": [
         "Under The Gun"
+      ]
+    },
+    {
+      "artist": "Yeat",
+      "album": "2093",
+      "track": "If We Being Rëal",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0203e3ce4b238512cfb42dbc95",
+      "previewUrl": null,
+      "url": "https://open.spotify.com/track/0YThXX1dqUpYBLyJNAsF9N",
+      "tracks": [
+        "If We Being Rëal",
+        "Nothing Changë"
       ]
     },
     {
@@ -1459,11 +1566,34 @@
       ]
     },
     {
+      "artist": "They Are Gutting a Body of Water, DJ Manny",
+      "album": "KOOL FAITH / LOOSIES II",
+      "track": "5dime (ft. DJ Manny)",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02af0bd44f39eec2408b132bb1",
+      "previewUrl": null,
+      "url": "https://open.spotify.com/track/2AXuAGSTbhwR5Ttglk20tN",
+      "tracks": [
+        "5dime (ft. DJ Manny)",
+        "kool marder (ft. Cashier)",
+        "the rook",
+        "stone driveway bypass (ft. dupontpavilion, beat fella)",
+        "let it kill you",
+        "charter spec (ft. Horse Jumper of Love)",
+        "my Happening (ft. SPIRIT OF THE BEEHIVE)",
+        "paint the bride",
+        "sport with Me",
+        "illusion hue (ft. Toner)",
+        "old irish (ft. Taurus Judge, Fib, Melaina Kol)",
+        "free willy",
+        "raincheat (ft. Morgan Garrett)"
+      ]
+    },
+    {
       "artist": "Elliott Smith",
       "album": "XO",
       "track": "Bottle Up And Explode!",
       "coverUrl": "https://i.scdn.co/image/ab67616d00001e02cdf1be0ff556d169eade4368",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bd/9b/9a/bd9b9a70-2ea5-6b1d-5163-0fde0c67f2e2/mzaf_4868391998495919483.plus.aac.p.m4a",
+      "previewUrl": null,
       "url": "https://open.spotify.com/track/2c7AnyxXkbemyTEpzprQVx",
       "tracks": [
         "Bottle Up And Explode!"
@@ -1485,7 +1615,7 @@
       "album": "Beyondless",
       "track": "Catch It",
       "coverUrl": "https://i.scdn.co/image/ab67616d00001e0238fc0cfaacabd72362258c4f",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/99/f2/36/99f236b2-e2e6-c994-c445-4c63d05ed231/mzaf_8641288432469556777.plus.aac.p.m4a",
+      "previewUrl": null,
       "url": "https://open.spotify.com/track/4U66v5HPx8UkBLRjpMsv9R",
       "tracks": [
         "Catch It"
@@ -1496,7 +1626,7 @@
       "album": "Becky",
       "track": "Becky",
       "coverUrl": "https://i.scdn.co/image/ab67616d00001e029a2500d456d1af831d51d4f2",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/17/42/d0/1742d0b0-738f-ce40-f388-8d97ebcdebfa/mzaf_15775421024071568640.plus.aac.p.m4a",
+      "previewUrl": null,
       "url": "https://open.spotify.com/track/5QT5OVY55Re6EgbhnxbnhK",
       "tracks": [
         "Becky"
@@ -1507,7 +1637,7 @@
       "album": "DAYTONA",
       "track": "If You Know You Know",
       "coverUrl": "https://i.scdn.co/image/ab67616d00001e02263555eebbe2b375593aa31e",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/17/a2/9e/17a29e95-d8d4-6710-7a6b-a3a46bb04b33/mzaf_2579690665966126426.plus.aac.p.m4a",
+      "previewUrl": null,
       "url": "https://open.spotify.com/track/6bGwKHXHNLmTy6yt147FPh",
       "tracks": [
         "If You Know You Know"
@@ -1529,7 +1659,7 @@
       "album": "Killshot (Slowed + Reverb)",
       "track": "Killshot - Slowed + Reverb",
       "coverUrl": "https://i.scdn.co/image/ab67616d00001e0268b647e4976494925778007f",
-      "previewUrl": null,
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a5/d3/3c/a5d33cc9-215d-cad6-d8a5-38ca526a11da/mzaf_14543462640731627547.plus.aac.p.m4a",
       "url": "https://open.spotify.com/track/6pdyvJQkPkwo2WoDH7tFHO",
       "tracks": [
         "Killshot - Slowed + Reverb"
@@ -1547,11 +1677,24 @@
       ]
     },
     {
+      "artist": "buoa, fadewtf",
+      "album": "U COULD",
+      "track": "Never Changed",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02abe45d7d96869d81da42716a",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ff/8b/dc/ff8bdc31-6731-10af-72ac-959da2015262/mzaf_14609033031737247548.plus.aac.p.m4a",
+      "url": "https://open.spotify.com/track/1QIa7dwl9WeIYvmcbZxGuB",
+      "tracks": [
+        "Never Changed",
+        "HeliMAn",
+        "Heartlock"
+      ]
+    },
+    {
       "artist": "Learner",
       "album": "Party",
       "track": "Party",
       "coverUrl": "https://i.scdn.co/image/ab67616d00001e023307196a4fc4f6860a6b37f4",
-      "previewUrl": null,
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/73/05/b2/7305b296-9eb3-ac7c-25e4-eacc075efe2b/mzaf_18066820777845290791.plus.aac.p.m4a",
       "url": "https://open.spotify.com/track/4dy9vLooZmhKc4NsjR7bsJ",
       "tracks": [
         "Party"
@@ -1592,15 +1735,26 @@
       ]
     },
     {
-      "artist": "buoa, Greg Flimsy",
-      "album": "U COULD",
-      "track": "Heartlock",
-      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02abe45d7d96869d81da42716a",
+      "artist": "Yeaa1t",
+      "album": "All (Live)",
+      "track": "All I Think About",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e025c98615e387ff9ba07b28480",
       "previewUrl": null,
-      "url": "https://open.spotify.com/track/0Q2CcRdsXFA2LT0GKlgpPR",
+      "url": "https://open.spotify.com/track/0Ru365IyRVRNBA7GhCjG9B",
       "tracks": [
-        "Heartlock",
-        "Never Changed"
+        "All I Think About"
+      ]
+    },
+    {
+      "artist": "ApolloRed1",
+      "album": "AR1 vs The World 2.0",
+      "track": "Instar#",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e026c42da556477528b1325abac",
+      "previewUrl": null,
+      "url": "https://open.spotify.com/track/0d0FDfjlYbkRK3xsr3LFRO",
+      "tracks": [
+        "Instar#",
+        "goodnight#"
       ]
     },
     {
@@ -1662,6 +1816,17 @@
       ]
     },
     {
+      "artist": "cxphex, Yeat Leaked",
+      "album": "Mob Tiez",
+      "track": "Mob Tiez",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02ea262261204d9eb1bd066e0d",
+      "previewUrl": null,
+      "url": "https://open.spotify.com/track/1DTBlkvxv3gtXVcFdoEhVr",
+      "tracks": [
+        "Mob Tiez"
+      ]
+    },
+    {
       "artist": "Gaadge",
       "album": "Somewhere Down Below",
       "track": "Any Timers",
@@ -1698,7 +1863,7 @@
       "artist": "Summrs, Yeat",
       "album": "BADMAN",
       "track": "FREEZER",
-      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0270fd4e9f64652f94a715381b",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e027ced1a0a941ab69217f1a64c",
       "previewUrl": null,
       "url": "https://open.spotify.com/track/1uAAF1u0yZJ9aDIx9FyHji",
       "tracks": [
@@ -1739,28 +1904,14 @@
       ]
     },
     {
-      "artist": "ApolloRed1",
-      "album": "AR1 vs The World 2.0",
-      "track": "goodnight#",
-      "coverUrl": "https://i.scdn.co/image/ab67616d00001e026c42da556477528b1325abac",
+      "artist": "xtcsyyy",
+      "album": "Wonky V2",
+      "track": "Wonky V2",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0298404cb1fb946bfb2bc8d2f8",
       "previewUrl": null,
-      "url": "https://open.spotify.com/track/2CggJ1MdJQ6jpRes4MHoHm",
+      "url": "https://open.spotify.com/track/2CAyq3XD3kQqBVjPrHSPmD",
       "tracks": [
-        "goodnight#"
-      ]
-    },
-    {
-      "artist": "Yeat",
-      "album": "2 Alivë (Geëk Pack)",
-      "track": "Dub",
-      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02ddbc8eccc4c64cce7f032019",
-      "previewUrl": null,
-      "url": "https://open.spotify.com/track/2Ocbja3GNcxq9Ualmmvfc1",
-      "tracks": [
-        "Dub",
-        "On tha linë",
-        "Poppin",
-        "Nvr again"
+        "Wonky V2"
       ]
     },
     {
@@ -1768,48 +1919,21 @@
       "album": "Demoed",
       "track": "Andrew Jackson Asshat - More Eaze Version",
       "coverUrl": "https://i.scdn.co/image/ab67616d00001e02361ab33210e4809f8666b911",
-      "previewUrl": null,
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0f/58/af/0f58af40-1b6c-9c8d-9fd4-26ab8feb50be/mzaf_17815635434884679236.plus.aac.p.m4a",
       "url": "https://open.spotify.com/track/2PNtKxHVdKDGvsR2k2liTm",
       "tracks": [
         "Andrew Jackson Asshat - More Eaze Version"
       ]
     },
     {
-      "artist": "Playboi Carti",
-      "album": "MUSIC",
-      "track": "OPM BABI",
-      "coverUrl": "https://i.scdn.co/image/ab67616d00001e026b219c8d8462bfe254a20469",
-      "previewUrl": null,
-      "url": "https://open.spotify.com/track/76yJsfb1CUy5Um8nFL7jKQ",
+      "artist": "SeptembersRich, Yeat",
+      "album": "2high",
+      "track": "Tesla (feat. Yeat)",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02cbfa74315fe680c68d5d8486",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4a/6f/0a/4a6f0ac9-faf3-0c26-69c8-2149d2201038/mzaf_11184720393107282401.plus.aac.p.m4a",
+      "url": "https://open.spotify.com/track/2Pj4QgfmnQ37Kn5eMhxBy1",
       "tracks": [
-        "OPM BABI",
-        "CRANK",
-        "POP OUT",
-        "OLYMPIAN",
-        "I SEEEEEE YOU BABY BOI",
-        "K POP",
-        "TOXIC (with Skepta)",
-        "EVIL J0RDAN",
-        "LIKE WEEZY",
-        "TRIM (with Future)",
-        "FINE SHIT",
-        "MUNYUN",
-        "RADAR",
-        "MOJO JOJO",
-        "DIS 1 GOT IT",
-        "WAKE UP F1LTHY (with Travis Scott)",
-        "OVERLY",
-        "GOOD CREDIT (with Kendrick Lamar)",
-        "RATHER LIE (with The Weeknd)",
-        "BACKD00R (feat. Kendrick Lamar & Jhené Aiko)",
-        "SOUTH ATLANTA BABY",
-        "TWIN TRIM (with Lil Uzi Vert)",
-        "COCAINE NOSE",
-        "HBA",
-        "WALK",
-        "JUMPIN (with Lil Uzi Vert)",
-        "CRUSH (with Travis Scott)",
-        "CHARGE DEM HOES A FEE (with Future & Travis Scott)"
+        "Tesla (feat. Yeat)"
       ]
     },
     {
@@ -1873,17 +1997,6 @@
       "url": "https://open.spotify.com/track/531gmabvCuMNEeVcHQjGgs",
       "tracks": [
         "make.it.last.x.full.body.2.recovery"
-      ]
-    },
-    {
-      "artist": "Lil Novi, North West",
-      "album": "MULA THA ROOT OF ALL EVIL",
-      "track": "MULA THA ROOT OF ALL EVIL",
-      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02744fbce8be1af93e9f3d7c38",
-      "previewUrl": null,
-      "url": "https://open.spotify.com/track/178Kk0lBFBHRh8EhuRj7YY",
-      "tracks": [
-        "MULA THA ROOT OF ALL EVIL"
       ]
     },
     {
@@ -1953,6 +2066,17 @@
       ]
     },
     {
+      "artist": "Lil Novi, North West",
+      "album": "MULA THA ROOT OF ALL EVIL",
+      "track": "MULA THA ROOT OF ALL EVIL",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02744fbce8be1af93e9f3d7c38",
+      "previewUrl": null,
+      "url": "https://open.spotify.com/track/178Kk0lBFBHRh8EhuRj7YY",
+      "tracks": [
+        "MULA THA ROOT OF ALL EVIL"
+      ]
+    },
+    {
       "artist": "They Are Gutting a Body of Water, Audiotree",
       "album": "They Are Gutting a Body of Water on Audiotree Live",
       "track": "texas instruments - Audiotree Live Version",
@@ -1999,17 +2123,6 @@
       ]
     },
     {
-      "artist": "Weezer, Wednesday",
-      "album": "Weezer",
-      "track": "We Might as Well Be Strangers (ft. Wednesday)",
-      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02bab93e255f1e165f062503b9",
-      "previewUrl": null,
-      "url": "https://open.spotify.com/track/4O0KzEvuPxIT0iom2QOdPO",
-      "tracks": [
-        "We Might as Well Be Strangers (ft. Wednesday)"
-      ]
-    },
-    {
       "artist": "Her New Knife",
       "album": "lyre",
       "track": "lyre",
@@ -2031,18 +2144,8 @@
         "Huckleberry",
         "Negotiating the Charade",
         "Broken Records",
-        "Hipsterectomy"
-      ]
-    },
-    {
-      "artist": "Ken Carson",
-      "album": "More Chaos",
-      "track": "LiveLeak",
-      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0253b16cd45ce027fc7b65f9e8",
-      "previewUrl": null,
-      "url": "https://open.spotify.com/track/7aURTqVzpZxkJfboCvGc69",
-      "tracks": [
-        "LiveLeak"
+        "Hipsterectomy",
+        "Changing Lanes"
       ]
     },
     {
@@ -2112,17 +2215,6 @@
       ]
     },
     {
-      "artist": "Bladee",
-      "album": "Sulfur Surfer",
-      "track": "Durins Bane",
-      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0245114642b5642bace31a8819",
-      "previewUrl": null,
-      "url": "https://open.spotify.com/track/36JQQxmWRgFsr9pRL0jHuC",
-      "tracks": [
-        "Durins Bane"
-      ]
-    },
-    {
       "artist": "They Are Gutting a Body of Water",
       "album": "s",
       "track": "behind the waterfall",
@@ -2132,17 +2224,6 @@
       "tracks": [
         "behind the waterfall",
         "tagabow (intro)"
-      ]
-    },
-    {
-      "artist": "sallywants",
-      "album": "illseeuthen",
-      "track": "illseeuthen",
-      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02511160a253f5f739c78d985b",
-      "previewUrl": null,
-      "url": "https://open.spotify.com/track/2ZA04shbkBGLD3ASIpmSmW",
-      "tracks": [
-        "illseeuthen"
       ]
     },
     {
@@ -2161,7 +2242,7 @@
       "album": "Mic City Sons",
       "track": "Get Lucky",
       "coverUrl": "https://i.scdn.co/image/ab67616d00001e025287d6042c480fe8048cc646",
-      "previewUrl": null,
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/84/43/41/844341a9-f6dd-b1b8-bb79-05658cefe9f4/mzaf_8664546776028385914.plus.aac.p.m4a",
       "url": "https://open.spotify.com/track/5PKjC9aNg0d15j8oft8Dbi",
       "tracks": [
         "Get Lucky"
@@ -2172,7 +2253,7 @@
       "album": "chrome is lullaby",
       "track": "skinny/baby",
       "coverUrl": "https://i.scdn.co/image/ab67616d00001e0253e6ef0338551af3729533a1",
-      "previewUrl": null,
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/75/cc/56/75cc5683-247b-c97b-2c16-ab052d9f5bed/mzaf_2722846687451028652.plus.aac.p.m4a",
       "url": "https://open.spotify.com/track/0Cbam1l21ueridYW9kKmP7",
       "tracks": [
         "skinny/baby",
@@ -2210,9 +2291,7 @@
       "previewUrl": null,
       "url": "https://open.spotify.com/track/0N7tCm0qrH7JFmDfwkRfRI",
       "tracks": [
-        "Yeah",
-        "SS26",
-        "Rock Music"
+        "Yeah"
       ]
     },
     {
@@ -2371,6 +2450,17 @@
       ]
     },
     {
+      "artist": "Toner",
+      "album": "Dynasty House",
+      "track": "Cleo",
+      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02b7ee17ecc095c5c1999a53cd",
+      "previewUrl": null,
+      "url": "https://open.spotify.com/track/6MwhvAAoYQteRQHTon9TSD",
+      "tracks": [
+        "Cleo"
+      ]
+    },
+    {
       "artist": "Flowers For Emily",
       "album": "Plastic",
       "track": "Plastic",
@@ -2453,17 +2543,6 @@
     },
     {
       "artist": "Yeat",
-      "album": "2093",
-      "track": "Nothing Changë",
-      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0203e3ce4b238512cfb42dbc95",
-      "previewUrl": null,
-      "url": "https://open.spotify.com/track/3rLjenWhYQNFGI1xrvTHWy",
-      "tracks": [
-        "Nothing Changë"
-      ]
-    },
-    {
-      "artist": "Yeat",
       "album": "Feël no wayz (Yeat mix)",
       "track": "Feël no wayz (Yeat mix)",
       "coverUrl": "https://i.scdn.co/image/ab67616d00001e02094cdc28bcb0006979fc2720",
@@ -2482,84 +2561,6 @@
       "url": "https://open.spotify.com/track/1CYDySEHaUnDLLAzMPwXr8",
       "tracks": [
         "looking back"
-      ]
-    },
-    {
-      "artist": "julie",
-      "album": "my anti-aircraft friend",
-      "track": "tenebrist",
-      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02e3bfd44b116471999e47a910",
-      "previewUrl": null,
-      "url": "https://open.spotify.com/track/29YiKKAyxO054LY7wlDjzu",
-      "tracks": [
-        "tenebrist",
-        "catalogue"
-      ]
-    },
-    {
-      "artist": "skaiwater",
-      "album": "pinkPrint 3",
-      "track": "ctrl",
-      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02ed6aafa170119d49a0aff09f",
-      "previewUrl": null,
-      "url": "https://open.spotify.com/track/6UYHE1YrJyRatSsY9SAyFo",
-      "tracks": [
-        "ctrl"
-      ]
-    },
-    {
-      "artist": "Yeat",
-      "album": "Already Rich",
-      "track": "Already Rich",
-      "coverUrl": "https://i.scdn.co/image/ab67616d00001e026841cb9bfe5838611a97e2aa",
-      "previewUrl": null,
-      "url": "https://open.spotify.com/track/61eJ7HqXGyHfmHIqJApX7v",
-      "tracks": [
-        "Already Rich"
-      ]
-    },
-    {
-      "artist": "Flowers For Emily",
-      "album": "Dissonance",
-      "track": "Dissonance",
-      "coverUrl": "https://i.scdn.co/image/ab67616d00001e022a38e3f0fc543d64600ed404",
-      "previewUrl": null,
-      "url": "https://open.spotify.com/track/4w7LQTtPMtJ4yQbfBn0Fsk",
-      "tracks": [
-        "Dissonance"
-      ]
-    },
-    {
-      "artist": "Heatmiser",
-      "album": "Mic City Sons (30th Anniversary)",
-      "track": "Christian Brothers - Rock Version",
-      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02a2ead21c78a3fe6cf52cca23",
-      "previewUrl": null,
-      "url": "https://open.spotify.com/track/6EMvreu6YOH4mFS07sUHMG",
-      "tracks": [
-        "Christian Brothers - Rock Version"
-      ]
-    },
-    {
-      "artist": "Flowers For Emily",
-      "album": "+44",
-      "track": "+44",
-      "coverUrl": "https://i.scdn.co/image/ab67616d00001e02dbabaa6bd075fc235b836c52",
-      "previewUrl": null,
-      "url": "https://open.spotify.com/track/2TKc8YIKKCvUPf9gVOV6VL",
-      "tracks": [
-        "+44"
-      ]
-    },
-    {
-      "artist": "GELO, Lil Wayne",
-      "album": "Tweaker (Remix)",
-      "track": "Tweaker (feat. Lil Wayne) - Remix",
-      "coverUrl": "https://i.scdn.co/image/ab67616d00001e0220b0519c5e37936ffa6faab6",
-      "previewUrl": null,
-      "url": "https://open.spotify.com/track/16m5nuykE5WbvIjSAFvK6E",
-      "tracks": [
-        "Tweaker (feat. Lil Wayne) - Remix"
       ]
     }
   ]
