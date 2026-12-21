@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T06:18:25.198Z",
+  "updated": "2026-12-21T18:44:03.054Z",
   "bands": {
     "hoster": [
       {
@@ -228,7 +228,7 @@
         "spotify": "https://open.spotify.com/album/5vAYDTZAW3ySKhEuQZFRr2",
         "appleMusic": "https://music.apple.com/us/album/for-sore-eyes-single/6829603443",
         "bandcamp": null,
-        "previewUrl": null
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ba/35/ec/ba35ec74-2c98-f063-2625-1f768df92691/mzaf_2374781327238305526.plus.aac.p.m4a"
       },
       {
         "id": "07BQ5A74Fx586R7DwtHUzA",
@@ -250,7 +250,7 @@
         "spotify": "https://open.spotify.com/album/0VX3bCGOXm8eDkUrqX6hpk",
         "appleMusic": "https://music.apple.com/us/album/marie/1722642380",
         "bandcamp": "https://rogersonlyson.bandcamp.com/album/marie",
-        "previewUrl": null
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/df/c6/c9/dfc6c907-cd7a-93f2-2adf-cd0882c6abc0/mzaf_18314464987974343121.plus.aac.p.m4a"
       }
     ]
   }
