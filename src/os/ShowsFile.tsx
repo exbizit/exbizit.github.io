@@ -78,6 +78,15 @@ function ShowRow({ show }: { show: Show }) {
         </p>
       </div>
       <div className="sf-act">
+        {show.poster && (
+          <div className="flex gap-2">
+            {[show.poster, ...(show.additionalPosters ?? [])].map((poster, i) => (
+              <a key={poster} href={poster} target="_blank" rel="noopener noreferrer" aria-label={`Flyer ${i + 1} for ${show.venue}`}>
+                <img src={poster} alt="" loading="lazy" style={{ width: 56, height: 72, objectFit: 'contain' }} />
+              </a>
+            ))}
+          </div>
+        )}
         {show.status && STATUS[show.status] && <span className="sf-status">{STATUS[show.status]}</span>}
         {show.ticketUrl && !off && (
           <a className="bf-show-tix" href={show.ticketUrl} target="_blank" rel="noopener noreferrer">

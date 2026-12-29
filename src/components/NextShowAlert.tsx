@@ -21,6 +21,7 @@ export default function NextShowAlert({
 }) {
   // Before the early return: hooks must run on every render
   const [posterOpen, setPosterOpen] = useState(false)
+  const [posterIndex, setPosterIndex] = useState(0)
   const next = shows[0]
   if (!next) return null
   const { day, month, weekday, time } = formatShowDate(next.date)
@@ -117,10 +118,10 @@ export default function NextShowAlert({
 
       {next.poster && (
         <Lightbox
-          photos={[{ src: next.poster, caption: `${next.venue} · ${weekday} ${day} ${month}` }]}
-          index={posterOpen ? 0 : null}
+          photos={[next.poster, ...(next.additionalPosters ?? [])].map(src => ({ src, caption: `${next.venue} · ${weekday} ${day} ${month}` }))}
+          index={posterOpen ? posterIndex : null}
           onClose={() => setPosterOpen(false)}
-          onNavigate={() => {}}
+          onNavigate={setPosterIndex}
           label="Show poster"
         />
       )}

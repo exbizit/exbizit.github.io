@@ -1,4 +1,25 @@
 {
   "_readme": "Hand-written upcoming shows. Add one object per show to `shows` (see the Show type in shows.ts for every field). A show on several bands' bills goes in ONCE with every band slug in `lineup`. Once a show's date has passed, the 'Archive past shows' GitHub Action moves it out of here into shows.past.json (every 2 days), so this file only ever holds what's coming up.",
-  "shows": []
+  "shows": [
+    {
+      "id": "house-show-2027-01-02",
+      "date": "2027-01-02T19:00",
+      "venue": "House show",
+      "city": "Location via DM",
+      "lineup": [
+        "hoster",
+        "maryswhitelie"
+      ],
+      "alsoPlaying": [
+        "Sally Wants",
+        "Eye99"
+      ],
+      "note": "DM @hoster.band for address.",
+      "poster": "/photos/shows/2027-01-02-house-show.png",
+      "additionalPosters": [
+        "/photos/shows/2027-01-02-house-show-alternate.jpeg"
+      ],
+      "source": "manual"
+    }
+  ]
 }

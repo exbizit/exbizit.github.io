@@ -162,15 +162,17 @@ function ShowRow({
     </div>
 
     {show.poster && open && (
-      <div className="pb-5">
-        <a href={show.poster} target="_blank" rel="noopener noreferrer" title="Open full size">
+      <div className="pb-5 flex flex-wrap gap-4">
+        {[show.poster, ...(show.additionalPosters ?? [])].map((poster, i) => (
+        <a key={poster} href={poster} target="_blank" rel="noopener noreferrer" title="Open full size">
           <img
-            src={show.poster}
-            alt={`Poster: ${show.venue}, ${month} ${day}`}
+            src={poster}
+            alt={`Flyer ${i + 1}: ${show.venue}, ${month} ${day}`}
             className="block w-full"
             style={{ maxWidth: 420 }}
           />
         </a>
+        ))}
       </div>
     )}
     </div>

@@ -4,12 +4,13 @@ interface VideoEmbedProps {
   platform: 'youtube' | 'vimeo'
   videoId: string
   title: string
+  startSeconds?: number
 }
 
-export default function VideoEmbed({ platform, videoId, title }: VideoEmbedProps) {
+export default function VideoEmbed({ platform, videoId, title, startSeconds }: VideoEmbedProps) {
   const src =
     platform === 'youtube'
-      ? `https://www.youtube.com/embed/${videoId}?rel=0&modestbranding=1&color=white&enablejsapi=1`
+      ? `https://www.youtube.com/embed/${videoId}?rel=0&modestbranding=1&color=white&enablejsapi=1${startSeconds ? `&start=${startSeconds}` : ''}`
       : `https://player.vimeo.com/video/${videoId}?title=0&byline=0&portrait=0`
 
   return (

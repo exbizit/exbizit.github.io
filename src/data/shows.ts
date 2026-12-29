@@ -27,6 +27,8 @@ export interface Show {
   note?: string
   /** Show poster image URL (e.g. the TicketWeb event art) */
   poster?: string
+  /** Alternate flyers for the same event, not separate show entries. */
+  additionalPosters?: string[]
   /** 'ticketweb' rows are overwritten by the importer — hand-edit 'manual' rows only */
   source?: 'manual' | 'ticketweb'
 }

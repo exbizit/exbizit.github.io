@@ -378,9 +378,13 @@ function NextShow({ show, bandSlug }: { show: ReturnType<typeof getShowsForBand>
         )}
         {off && <p className="bf-show-off">{show.status === 'soldout' ? 'SOLD OUT' : 'CANCELLED'}</p>}
         {show.poster && (
-          <a className="bf-show-poster" href={show.poster} target="_blank" rel="noopener noreferrer" aria-label={`Flyer for ${show.venue}`}>
-            <img src={show.poster} alt="" loading="lazy" />
-          </a>
+          <div className="flex gap-2">
+            {[show.poster, ...(show.additionalPosters ?? [])].map((poster, i) => (
+              <a key={poster} className="bf-show-poster" href={poster} target="_blank" rel="noopener noreferrer" aria-label={`Flyer ${i + 1} for ${show.venue}`}>
+                <img src={poster} alt="" loading="lazy" />
+              </a>
+            ))}
+          </div>
         )}
       </div>
     </div>
