@@ -279,7 +279,7 @@ export const BANDS: Band[] = [
       { platform: 'instagram', url: 'https://instagram.com/maryswhitelie', label: '@maryswhitelie' },
     ],
     videos: [
-      { platform: 'youtube', videoId: 'IjpyZ8tBqcQ', title: "Mary’s White Lie — live video", startSeconds: 886 },
+      { platform: 'youtube', videoId: 'IjpyZ8tBqcQ', title: "Mary’s White Lie — live video", startSeconds: 70 },
     ],
     bandcamp: {
       albumUrl: 'https://maryswhitelie.bandcamp.com/album/stable-of-stone',
